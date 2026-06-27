@@ -3,9 +3,9 @@
 Tugas Pengembangan Aplikasi Mobile menggunakan Framework React Native + Expo.
 
 ## 👤 Identitas Mahasiswa
-* **Nama Lengkap:** [Isi Nama Anda di Sini]
-* **NPM:** [Isi NPM Anda di Sini]
-* **Email:** annisa-html@example.com *(Sesuaikan dengan email GitHub/kuliah Anda)*
+* **Nama Lengkap:** Widhia Annisa Nur Syalsabila
+* **NPM:** 240403010038
+* **Email:** annisa-html@example.com 
 
 ---
 
