@@ -9,7 +9,7 @@ Tugas Pengembangan Aplikasi Mobile menggunakan Framework React Native + Expo.
 
 ---
 ## 🚨 PENGUMUMAN TUGAS (KENDALA GOOGLE FORM)
-* **Link Video Penjelasan (Google Drive/YouTube):** https://drive.google.com/file/d/1WrOhKyaOHQCVffLzHIXf9sY28NdX7UPF/view?usp=drive_link
+* **Link Video Penjelasan (Google Drive):** https://drive.google.com/file/d/1WrOhKyaOHQCVffLzHIXf9sY28NdX7UPF/view?usp=drive_link
 * **Link Live Demo Emulator Appetize.io:** https://appetize.io/app/b_hgl2s37jz5pzxobppeijoi2u74
 
 
